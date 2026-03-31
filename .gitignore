@@ -1,0 +1,46 @@
+# Laravel core
+/vendor
+/node_modules
+/public/build
+/public/hot
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Storage (keep structure, ignore contents)
+/storage/app/*
+!/storage/app/.gitignore
+
+/storage/framework/*
+!/storage/framework/.gitignore
+
+/storage/logs/*
+!/storage/logs/.gitignore
+
+# Cache
+/bootstrap/cache/*
+
+# Logs
+*.log
+
+# IDE / OS
+/.idea
+/.vscode
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Testing
+.phpunit.result.cache
+coverage/
+
+# NPM
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Vite
+vite.config.js.timestamp*
